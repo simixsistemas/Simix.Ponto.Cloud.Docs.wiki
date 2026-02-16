@@ -1,0 +1,1 @@
+Este guia descreve o passo a passo completo para contribuir com a documentação, desde a preparação do ambiente até a aprovação do seu Pull Request.
