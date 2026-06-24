@@ -86,12 +86,14 @@ Exemplos de nomes de branch:
 ```
 Simix.Ponto.Cloud.Docs/
 ├── pt-BR/            ← Documentação em português
-│   ├── ...           ← Arquivos .md organizados por funcionalidade
+│   ├── ...           ← Arquivos .md organizados por categoria/funcionalidade
+│   ├── docs-nav.json ← Arquivo do menu de navegação
 ├── docs-langs.json   ← Configuração de idiomas
 └── README.md
 ```
 
-Os arquivos de documentação ficam dentro da pasta `pt-BR/` e são escritos em **Markdown** (`.md`).
+Os arquivos de documentação ficam dentro da pasta `pt-BR/` e são escritos em **Markdown** (`.md`).  
+O arquivo de navegação fica em [pt-BR/docs-langs.json](https://github.com/simixsistemas/Simix.Ponto.Cloud.Docs/blob/dev/pt-BR/docs-nav.json) e é em formato json hieráquico (``items``) com a descrição (``text``) e caminho/link (``path``) de cada opção do menu lateral. 
 
 ### 4.2 Boas práticas ao escrever
 
