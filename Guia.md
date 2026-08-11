@@ -170,7 +170,8 @@ Após criar o PR, solicite a revisão de um colega:
 
 1. Na barra lateral direita do PR, localize **"Reviewers"**.
 2. Clique na engrenagem e selecione o(s) revisor(es) da equipe.
-3. Aguarde o feedback. O revisor pode aprovar, solicitar alterações ou comentar.
+3. Selecione o Assignees e Labels (Documentation e Enhancement).
+4. Aguarde o feedback. O revisor pode aprovar, solicitar alterações ou comentar.
 
 ---
 
